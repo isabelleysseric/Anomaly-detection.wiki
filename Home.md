@@ -9,26 +9,42 @@
 <br/>
 <br/>
 
-Welcome to the Anomaly-detection wiki!
-<br/>
-<br/>
 
 ## Resume
-Ce travail implémente un algorithme de segmentation semi-automatique par croissance de région. Plusieurs méthodes ont été utilisées: du *filtrage d'images*, des *opérations morphologiques* et des *techniques de segmentation d'images*.
-
+<p align='justify'>Ce travail implémente un algorithme de segmentation semi-automatique par croissance de région. Plusieurs méthodes ont été utilisées: du *filtrage d'images*, des *opérations morphologiques* et des *techniques de segmentation d'images*.</p>
 <br/>
 <br/>
 
 
-## Introduction
+## Interaction avec l'utilisateur
+<p align='justify'>L'algorithme demande à l'utilisateur de fournir un point de départ pour la croissance de région. Il pourra alors cliquer sur l'image qui est affichée et la fonction retourne les coordonnées du point selectionné.</p>
+<p align='justify'></p>
+<br/>
+<br/>
+
+
+## Segmentation par croissance de region
+<p align='justify'>Ici, nous avons l'implémentation de l'algorithme de croissance. L'algorithme est composé de trois étapes afin fonctionner correctement.</p><br/>
+<ol>
+  <li>Prétraitement et l'initialisation des données</li>
+  <li>Processus itératif de segmentation </li>
+  <li>Post-traitement de la segmentation.</li>
+</ol>
+<br/>
+<br/>
+
+
+## Mesures anatomiques de la vertebre
+<p align='justify'>Une fois la vertèbre segmentée, nous mesurons sa hauteur et sa largeur et les affichons. </p><br/>
+
+<p align='justify'>Ici, la largeur d'une vertèbre est égale à la distance entre les deux points les plus éloignés horizontalement, c'est-à-dire sur l'axe des x, tandis que sa hauteur est égale à la distance entre les deux points les plus éloignés verticalement, c'est-à-dire sur l'axe des y.</p>
+<p align='justify'></p>
 <br/>
 <br/>
 
 
 ## Discussion
+<p align='justify'></p>
+<p align='justify'></p>
 <br/>
 <br/>
-
-
-
-
