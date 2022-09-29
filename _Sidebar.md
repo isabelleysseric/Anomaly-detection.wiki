@@ -1,9 +1,9 @@
 **Wiki**
 
 * [Home](https://github.com/isabelleysseric/Anomaly-detection/wiki)
-    * [Introduction](https://github.com/isabelleysseric/Anomaly-detection/wiki#introduction)
     * [Resume](https://github.com/isabelleysseric/Anomaly-detection/wiki#resume)
-    * [Conclusion](https://github.com/isabelleysseric/Anomaly-detection/wiki#conclusion)
+    * [Introduction](https://github.com/isabelleysseric/Anomaly-detection/wiki#introduction)
+    * [Discussion](https://github.com/isabelleysseric/Anomaly-detection/wiki#discussion)
 
 
 **Dossiers**
