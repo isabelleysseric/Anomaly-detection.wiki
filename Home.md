@@ -6,13 +6,23 @@
 <br/>
 
 Welcome to the Anomaly-detection wiki!
+<br/>
+<br/>
+
+## Resume
+<br/>
+<br/>
 
 
 ## Introduction
+<br/>
+<br/>
 
-## Resume
 
 ## Discussion
+<br/>
+<br/>
+
 
 
 
