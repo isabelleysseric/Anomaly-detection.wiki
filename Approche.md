@@ -1,4 +1,3 @@
-
 [Anomaly-detection](https://github.com/isabelleysseric/Anomaly-detection) (GitHub)
 &nbsp; • &nbsp;[Anomaly-detection](https://github.com/isabelleysseric/Anomaly-detection/wiki) (Wiki)
 &nbsp; • &nbsp;[isabelleysseric.com](https://isabelleysseric.com) (Portfolio)
