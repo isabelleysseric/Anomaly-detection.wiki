@@ -52,6 +52,13 @@
 <br/>
 
 
+<video width="320" height="240" controls>
+  <source src="[movie.mp4](https://github.com/isabelleysseric/Anomaly-detection/blob/main/images/anomaly_detection_program.mp4)" type="video/mp4">
+</video>
+<br/>
+<br/>
+
+
 ## Discussion
 <p align='justify'></p>
 <p align='justify'></p>
