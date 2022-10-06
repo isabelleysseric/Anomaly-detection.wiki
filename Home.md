@@ -3,6 +3,13 @@
 <br/>
 
 
+<p align='center'>
+  <img src="https://github.com/isabelleysseric/Anomaly-detection/blob/main/images/anomaly_detection_1.png" />
+</p>
+<br/>
+<br/>
+
+
 [Anomaly-detection](https://github.com/isabelleysseric/Anomaly-detection) (GitHub)
 &nbsp; • &nbsp;[Anomaly-detection](https://github.com/isabelleysseric/Anomaly-detection/wiki) (Wiki)
 &nbsp; • &nbsp;[isabelleysseric.com](https://isabelleysseric.com) (Portfolio)
