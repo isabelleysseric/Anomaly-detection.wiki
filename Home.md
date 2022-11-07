@@ -4,13 +4,6 @@
 
 
 <p align='center'>
-  <img src="https://github.com/isabelleysseric/Anomaly-detection/blob/main/images/anomaly_detection_1.png" />
-</p>
-<br/>
-<br/>
-
-
-<p align='center'>
   <a href="https://github.com/isabelleysseric/Anomaly-detection">Anomaly-detection</a> (GitHub)
   &nbsp; • &nbsp;<a href="https://github.com/isabelleysseric/Anomaly-detection/wiki">Anomaly-detection</a> (Wiki)<br/>
   <a href="https://github.com/isabelleysseric">isabelleysseric</a> (GitHub)
