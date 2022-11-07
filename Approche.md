@@ -10,7 +10,7 @@
 
 
 ## Introduction
-Traitement d'une image tomodensitémétrique (CT) afin d'extraire les mesures atomiques de la hauteur et la largeur de la vertèbre. 
+Traitement d'une image tomodensitométrique (CT) afin d'extraire les mesures atomiques de la hauteur et la largeur de la vertèbre. 
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Anomaly-detection/blob/main/images/anomaly_detection_1.png" /><br/>
