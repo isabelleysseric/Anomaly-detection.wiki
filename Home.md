@@ -1,4 +1,4 @@
-# Segmentation d'images médicales et extraction de mesures anatomiques avec MATLAB
+# Detection d'anomalies
 <br/>
 <br/>
 
