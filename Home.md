@@ -61,8 +61,3 @@
 <br/>
 
 
-## Discussion
-<p align='justify'></p>
-<p align='justify'></p>
-<br/>
-<br/>
