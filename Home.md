@@ -27,14 +27,27 @@
 <br/>
 
 
-## Interaction avec l'utilisateur
+## Introduction
+Traitement d'une image tomodensitométrique (CT) afin d'extraire les mesures atomiques de la hauteur et la largeur de la vertèbre. 
+
+<p align='center'>
+  <img src="https://github.com/isabelleysseric/Anomaly-detection/blob/main/images/anomaly_detection_1.png" /><br/>
+  Figure: (a) image originale, (b) segmentation de la vertèbre, (c) extraction des mesures de la vertèbre.
+</p>
+<br/>
+<br/>
+
+
+## Methodologie
+
+### Interaction avec l'utilisateur
 <p align='justify'>L'algorithme demande à l'utilisateur de fournir un point de départ pour la croissance de région. Il pourra alors cliquer sur l'image qui est affichée et la fonction retourne les coordonnées du point selectionné.</p>
 <p align='justify'></p>
 <br/>
 <br/>
 
 
-## Segmentation par croissance de region
+### Segmentation par croissance de region
 <p align='justify'>Ici, nous avons l'implémentation de l'algorithme de croissance. L'algorithme est composé de trois étapes afin fonctionner correctement.</p><br/>
 <ol>
   <li>Prétraitement et l'initialisation des données</li>
@@ -45,7 +58,7 @@
 <br/>
 
 
-## Mesures anatomiques de la vertebre
+### Extraction des mesures anatomiques
 <p align='justify'>Une fois la vertèbre segmentée, nous mesurons sa hauteur et sa largeur et les affichons. </p><br/>
 
 <p align='justify'>Ici, la largeur d'une vertèbre est égale à la distance entre les deux points les plus éloignés horizontalement, c'est-à-dire sur l'axe des x, tandis que sa hauteur est égale à la distance entre les deux points les plus éloignés verticalement, c'est-à-dire sur l'axe des y.</p>
