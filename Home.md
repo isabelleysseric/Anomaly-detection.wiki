@@ -1,4 +1,4 @@
-# Detection d'anomalies de vertèbres  *Segmentation d'images et extraction d'informations*
+# Detection d'anomalies de vertèbres<br/>*Segmentation d'images et extraction d'informations*
 <br/>
 <br/>
 
