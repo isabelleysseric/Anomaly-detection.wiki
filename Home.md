@@ -55,6 +55,11 @@ Traitement d'une image tomodensitométrique (CT) afin d'extraire les mesures ato
 <br/>
 <br/>
 
+<p align='center'>
+  <img src="https://github.com/isabelleysseric/Anomaly-detection/blob/main/images/anomaly_detection_1.png" /><br/>
+  Figure: (a) image originale, (b) segmentation de la vertèbre, (c) extraction des mesures de la vertèbre.
+</p>
+
 
 
 <video>
