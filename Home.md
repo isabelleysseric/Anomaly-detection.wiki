@@ -1,6 +1,7 @@
 # Detection d'anomalies de vertèbres<br/>*Segmentation d'images et extraction d'informations*
-<br/>
-<br/>
+<p align='center'>
+  <img src="https://github.com/isabelleysseric/Anomaly-detection/blob/main/images/anomaly_detection_1.png" /><br/>
+</p>
 
 
 <p align='center'>
