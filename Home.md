@@ -1,4 +1,6 @@
-# Detection d'anomalies de vertèbres<br/>*Segmentation d'images et extraction d'informations*
+<h1 align='center'> Detection of vertebral anomalies</h1><br>
+<h2 align='center'>Image segmentation and information extraction</h2>
+
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Anomaly-detection/blob/main/images/anomaly_detection_1.png" /><br/>
 </p>
@@ -54,49 +56,48 @@
 <br/>
 
 
-## Resume
-<p align='justify'>Ce travail implémente un algorithme de segmentation semi-automatique par croissance de région. Plusieurs méthodes ont été utilisées: du *filtrage d'images*, des *opérations morphologiques* et des *techniques de segmentation d'images*.</p>
+## Project Description
+<p align='justify'>This work implements a semi-automatic segmentation algorithm by region growing. Several methods have been used: *image filtering*, *morphological operations* and *image segmentation techniques*.</p>
 <br/>
 <br/>
 
 
 ## Introduction
-Traitement d'une image tomodensitométrique (CT) afin d'extraire les mesures atomiques de la hauteur et la largeur de la vertèbre. 
+Processing a computed tomography (CT) image to extract atomic measurements of vertebral height and width.
 <br/>
 <br/>
 
 
-## Methodologie
+## Methodology
 
-### Interaction avec l'utilisateur
-<p align='justify'>L'algorithme demande à l'utilisateur de fournir un point de départ pour la croissance de région. Il pourra alors cliquer sur l'image qui est affichée et la fonction retourne les coordonnées du point selectionné.</p>
+### User interaction
+<p align='justify'>The algorithm asks the user to provide a starting point for the region growth. He can then click on the image that is displayed and the function returns the coordinates of the selected point.</p>
 <p align='justify'></p>
 <br/>
 <br/>
 
 
-### Segmentation par croissance de region
-<p align='justify'>Ici, nous avons l'implémentation de l'algorithme de croissance. L'algorithme est composé de trois étapes afin fonctionner correctement.</p><br/>
+### Segmentation by region growth
+<p align='justify'>Here we have the implementation of the growth algorithm. The algorithm is composed of three steps in order to work properly.</p><br/>
 <ol>
-  <li>Prétraitement et l'initialisation des données</li>
-  <li>Processus itératif de segmentation </li>
-  <li>Post-traitement de la segmentation.</li>
+  <li>Preprocessing and initialization of data</li>
+  <li>Iterative segmentation process</li>
+  <li>Post-processing of segmentation.</li>
 </ol>
 <br/>
 <br/>
 
 
-### Extraction des mesures anatomiques
-<p align='justify'>Une fois la vertèbre segmentée, nous mesurons sa hauteur et sa largeur et les affichons. </p><br/>
+### Extraction of anatomical measurements
+<p align='justify'>Once the vertebra is segmented, we measure its height and width and display them.</p><br/>
 
-<p align='justify'>Ici, la largeur d'une vertèbre est égale à la distance entre les deux points les plus éloignés horizontalement, c'est-à-dire sur l'axe des x, tandis que sa hauteur est égale à la distance entre les deux points les plus éloignés verticalement, c'est-à-dire sur l'axe des y.</p>
-<p align='justify'></p>
+<p align='justify'>Here, the width of a vertebra is equal to the distance between the two most distant points horizontally, i.e. on the x-axis, while its height is equal to the distance between the two most distant points vertically, i.e. on the y-axis.</p>
 <br/>
 <br/>
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Anomaly-detection/blob/main/images/anomaly_detection_1.png" /><br/>
-  Figure: (a) image originale, (b) segmentation de la vertèbre, (c) extraction des mesures de la vertèbre.
+  Figure: (a) original image, (b) segmentation of the vertebra, (c) extraction of the vertebra measurements.
 </p>
 
 
